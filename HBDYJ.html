@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise 💗</title>
+<link rel="stylesheet" href="YJ.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Birthday Challenge!</h1>
+    <p>Dula sa dear</p>
+    <p>2 games lang fighting 💗</p>
+
+    <h3 id="progress">Games Completed: 0/2</h3>
+	<div class="background-hearts" id="backgroundHearts"></div>
+    <!-- GAME 1 -->
+
+    <div class="game" id="game1">
+
+        <h2>🎯 Game 1: Guess the Number</h2>
+
+        <p>atoa first meet dear this year.</p>
+        <p>clue sa march hahaha 🤔</p>
+
+        <input type="number" id="guess" min="1" max="31"
+        placeholder="?">
+
+        <br>
+
+        <button onclick="checkGuess()">Guess!</button>
+
+        <p id="guessResult"></p>
+
+    </div>
+
+    <!-- GAME 2 -->
+
+    <div class="game hidden" id="game2">
+
+        <h2>💕 Game 2: Catch the Hearts!</h2>
+
+        <p>ipang click red hearts dear 💕 </p>
+
+        <h3>Hearts: <span id="score">0</span>/10</h3>
+
+        <div id="heartGame"></div>
+
+        <p id="heartMessage">Get ready! 💗</p>
+
+    </div>
+
+    <!-- UNLOCK -->
+
+    <div class="game hidden" id="unlock">
+
+        <h1>🎉 Nice One! 🎉</h1>
+
+        <p>Next napd soduko napd balik dear hahaha</p>
+
+        <div class="heart">💖🎁💖</div>
+
+        <h3>Happy Birthday Dear!!💖🎁💖 </h3>
+
+        <button onclick="openCard()">
+            Open Your Gift 🎀
+        </button>
+
+    </div>
+
+    <!-- BIRTHDAY CARD -->
+
+    <div id="card" class="hidden">
+
+        <h1> HAPPY BIRTHDAY! </h1>
+
+        <div class="heart">💗💗💗</div>
+
+        <h3>To My Special Person,</h3>
+
+        <p>
+            Happy Birthday! 🥳
+            To the girl who holds the missing piece to my puzzle. ❤️
+            I love how your mind works, whether you're solving Sudoku 
+            or simply making me the happiest man alive.
+            I hope your day is filled with happiness,
+            laughter, love, and beautiful memories.
+            Happy Birthday, my love! 💗
+            
+        </p>
+
+        <p>
+            May all your dreams come true.
+            You deserve all the happiness in the world.
+            Keep smiling and stay wonderful! 💕
+        </p>
+
+        <h2>🎁 Sending you lots of love! 🎁</h2>
+
+        <p>Made with ❤️ just for you.</p>
+
+    </div>
+
+</div>
+
+<script src="YJ.js"></script>
+
+
+
+</body>
+</html>

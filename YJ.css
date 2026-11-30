@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ffc0cb, #ffe4e1);
+    text-align: center;
+    color: #d63384;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #0002;
+}
+
+h1 {
+    color: #ff69b4;
+}
+
+button {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #ff1493;
+}
+
+input {
+    padding: 10px;
+    border: 2px solid pink;
+    border-radius: 10px;
+    width: 100px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.game {
+    background: #fff0f5;
+    padding: 18px;
+    border-radius: 18px;
+    margin: 15px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+#heartGame {
+    height: 320px;
+    background: linear-gradient(#ffe4f0, #fff0f5);
+    border: 2px dashed pink;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.falling-heart {
+    position: absolute;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+    z-index: 2;
+}
+
+#card {
+    background: #fff0f5;
+    border: 3px dashed pink;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.heart {
+    font-size: 40px;
+}
+
+/* Falling orange hearts background */
+
+.background-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.orange-heart {
+    position: absolute;
+    top: -50px;
+    color: #ff9f43;
+    font-size: 22px;
+    opacity: 0.65;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.7;
+    }
+    85% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Keep birthday content above hearts */
+
+.container {
+    position: relative;
+    z-index: 1;
+}
